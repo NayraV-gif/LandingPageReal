@@ -468,5 +468,63 @@
     </div>
   </div>
 </div>
+<!-- BOTÓN DESCARGAR CV -->
+<div class="cv-download">
+    <a href="cv.pdf" download class="btn-download">
+        ⬇ Descargar CV en PDF
+    </a>
+</div>
+
+<style>
+/* CONTENEDOR */
+.cv-download{
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* BOTÓN */
+.btn-download{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    padding: 1rem 2rem;
+
+    background: linear-gradient(135deg, #ff4d6d, #ff758f);
+
+    color: white;
+    text-decoration: none;
+
+    border-radius: 14px;
+
+    font-size: 1rem;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+
+    box-shadow: 0 10px 25px rgba(255, 77, 109, 0.25);
+}
+
+/* HOVER */
+.btn-download:hover{
+    transform: translateY(-4px);
+
+    box-shadow: 0 15px 35px rgba(255, 77, 109, 0.4);
+
+    opacity: 0.95;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px){
+
+    .btn-download{
+        width: 100%;
+        justify-content: center;
+    }
+
+}
+</style>
 </body>
 </html>
